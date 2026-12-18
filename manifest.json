@@ -1,0 +1,18 @@
+{
+  "name": "APKSeguro",
+  "short_name": "APKSeguro",
+  "description": "Buscador y verificador de APKs seguras para Android con reportes de la comunidad.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#047857",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
